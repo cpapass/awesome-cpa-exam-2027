@@ -52,6 +52,19 @@ The Uniform CPA Examination uses the **Core + Discipline** model: **3 Core secti
 
 ---
 
+## Free Printable CPA Formula & Quick-Reference PDFs (No Sign-Up)
+
+Print any 4-page Letter desk reference sheet directly — zero email gate or login required:
+
+| Section | Type | Free Printable Cheat Sheet (4-Page PDF) | Section Hub |
+| --- | --- | --- | --- |
+| **FAR** | Core | [CPA FAR Formula & Accounting Rules Cheat Sheet (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-far-formula-sheet.pdf) | [FAR Guide](https://www.cpapass.ai/sections/far) |
+| **AUD** | Core | [CPA AUD Standards, Risk & Audit Reports Quick Reference (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-aud-quick-reference.pdf) | [AUD Guide](https://www.cpapass.ai/sections/aud) |
+| **REG** | Core | [CPA REG Tax Rules, Basis & Business Law Quick Reference (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-reg-tax-quick-reference.pdf) | [REG Guide](https://www.cpapass.ai/sections/reg) |
+| **BAR** | Discipline | [CPA BAR Financial Analysis & Cost Accounting Formula Sheet (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-bar-formula-sheet.pdf) | [BAR Guide](https://www.cpapass.ai/sections/bar) |
+| **ISC** | Discipline | [CPA ISC SOC Reports, COSO & IT Controls Quick Reference (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-isc-quick-reference.pdf) | [ISC Guide](https://www.cpapass.ai/sections/isc) |
+| **TCP** | Discipline | [CPA TCP Tax Planning, Basis & Entity Quick Reference (PDF)](https://www.cpapass.ai/downloads/reference-sheets/cpa-tcp-tax-planning-sheet.pdf) | [TCP Guide](https://www.cpapass.ai/sections/tcp) |
+
 ## Free Practice Questions & Study Tools
 
 - [CPAPass Free CPA Practice Questions](https://www.cpapass.ai/cpa-practice-questions) — 30 original, source-reviewed MCQs across FAR, AUD, REG, BAR, ISC, and TCP with full explanations (part of CPAPass's 20,000+ MCQ, 900+ TBS, and 600+ video library).
